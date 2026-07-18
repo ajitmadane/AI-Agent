@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-community
+langchain-ollama
+ollama
+python-dotenv
+typing_extensions
